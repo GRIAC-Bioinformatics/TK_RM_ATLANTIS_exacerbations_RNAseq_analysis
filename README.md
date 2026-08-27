@@ -1,6 +1,6 @@
 # TK_RM_ATLANTIS_exacerbations_RNAseq_analysis
 
-Analysis of RNA-seq data from the [ATLANTIS](https://erj.ersjournals.com/content/60/1/2101993) study, relating nasal gene expression to **future asthma exacerbations**. The pipeline runs differential gene expression, builds and cross-validates clinical + transcriptomic prediction models, and replicates the top findings in an independent cohort (ALLIANCE).
+Analysis of RNA-seq data from the [ATLANTIS](https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(19)30049-9/abstract) study, relating nasal gene expression to **future asthma exacerbations**. The pipeline runs differential gene expression, builds and cross-validates clinical + transcriptomic prediction models, and replicates the top findings in an independent cohort (ALLIANCE).
 
 ## Overview
 
